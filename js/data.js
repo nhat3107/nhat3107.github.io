@@ -31,9 +31,9 @@ const SITE_DATA = {
       en: "Hello! I'm Nhat — a developer who loves programming, security, and code that works on the first try (rarely happens). Thank you all for being part of my university journey."
     },
     contacts: [
-      { label: "Email", value: "nhat@example.com", url: "mailto:nhat@example.com" },
-      { label: "GitHub", value: "github.com/nhat", url: "https://github.com/" },
-      { label: "LinkedIn", value: "linkedin.com/in/nhat", url: "https://www.linkedin.com/" }
+      { label: "Email", value: "nhatluong.it@gmail.com", url: "mailto:nhatluong.it@gmail.com" },
+      { label: "GitHub", value: "github.com/nhat3107", url: "https://github.com/nhat3107/" },
+      { label: "LinkedIn", value: "linkedin.com/in/minh-nhat-luong", url: "https://www.linkedin.com/in/minh-nhat-luong/ }
     ]
   },
 
