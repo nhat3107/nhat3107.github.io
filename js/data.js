@@ -135,8 +135,8 @@ const SITE_DATA = {
   invitation: {
     time: { vi: "9:30 sáng", en: "9:30 AM"},
     location: {
-      vi: "Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh (HCMUTE)",
-      en: "HCMC University of Technology and Education (HCMUTE)"
+      vi: "Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh",
+      en: "HCMC University of Technology and Education"
     }
   },
 
@@ -192,7 +192,7 @@ const SITE_DATA = {
       cardBody: "đến dự Lễ Tốt Nghiệp của",
       cardClosing: "Sự hiện diện của bạn là niềm vinh hạnh và niềm vui lớn của mình!",
       changeName: "Đổi tên",
-      footer: "Được xây dựng bằng HTML, CSS & JS"
+      footer: "Được xây dựng bằng ☕ & 🤖"
     },
     en: {
       navHome: "Home",
