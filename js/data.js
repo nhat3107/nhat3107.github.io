@@ -236,7 +236,7 @@ const SITE_DATA = {
       cardBody: "to the Graduation Ceremony of",
       cardClosing: "Your presence would mean the world to me!",
       changeName: "Change name",
-      footer: "Built with HTML, CSS & JS"
+      footer: "Built with ☕ & 🤖"
     }
   }
 };
