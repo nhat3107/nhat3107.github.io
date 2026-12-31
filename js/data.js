@@ -14,8 +14,8 @@ const SITE_DATA = {
       en: "Bachelor of Information Technology"
     },
     university: {
-      vi: "Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh (HCMUTE)",
-      en: "Ho Chi Minh City University of Technology and Education (HCMUTE)"
+      vi: "Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh",
+      en: "Ho Chi Minh City University of Technology and Engineering"
     },
     quote: {
       vi: "Luôn khát khao tri thức. Vượt lên trên những danh hiệu — không ngừng mở rộng chân trời.",
