@@ -33,7 +33,7 @@ const SITE_DATA = {
     contacts: [
       { label: "Email", value: "nhatluong.it@gmail.com", url: "mailto:nhatluong.it@gmail.com" },
       { label: "GitHub", value: "github.com/nhat3107", url: "https://github.com/nhat3107/" },
-      { label: "LinkedIn", value: "linkedin.com/in/minh-nhat-luong", url: "https://www.linkedin.com/in/minh-nhat-luong/ }
+      { label: "LinkedIn", value: "linkedin.com/in/minh-nhat-luong", url: "https://www.linkedin.com/in/minh-nhat-luong/" }
     ]
   },
 
