@@ -133,7 +133,7 @@ const SITE_DATA = {
 
   // Lời mời dự lễ (popup khi thua mini game). Để trống "time" nếu chưa có giờ cụ thể.
   invitation: {
-    time: "",
+    time: { vi: "9:30 sáng", en: "9:30 AM"},
     location: {
       vi: "Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh (HCMUTE)",
       en: "HCMC University of Technology and Education (HCMUTE)"
